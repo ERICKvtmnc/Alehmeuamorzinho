@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Princesa Aleh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=EB+Garamond:wght@400;600&amp;display=swap');
+        :root {
+            --gold: #d4af37;
+            --parchment: #f8f0e0;
+            --beige: #f5e8d3;
+        }
+        
+        body {
+            font-family: 'EB Garamond', serif;
+            background: var(--beige);
+            color: #3a2f1f;
+            min-height: 100vh;
+            overflow-y: auto;
+            padding: 40px 20px;
+        }
+        
+        .parchment {
+            background: var(--parchment);
+            box-shadow: 
+                inset 40px 0 60px -20px rgba(0,0,0,0.25),
+                inset -40px 0 60px -20px rgba(0,0,0,0.25),
+                0 40px 70px -20px rgba(0,0,0,0.5);
+            border: 24px solid transparent;
+            border-image: linear-gradient(#d4af37, #8b5a2b) 1;
+            position: relative;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 80px 70px 140px;
+            border-radius: 48px;
+        }
+        
+        .parchment::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(circle at 30% 20%, rgba(212,175,55,0.07) 0%, transparent 60%),
+                radial-gradient(circle at 70% 75%, rgba(212,175,55,0.05) 0%, transparent 60%);
+            pointer-events: none;
+            border-radius: 48px;
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 3px;
+        }
+        
+        .sparkle {
+            animation: sparkle 4s infinite alternate;
+        }
+        
+        @keyframes sparkle {
+            0% { text-shadow: 0 0 12px #fff, 0 0 24px #d4af37; }
+            100% { text-shadow: 0 0 28px #fff, 0 0 50px #d4af37, 0 0 70px #d4af37; }
+        }
+        
+        .ornate {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold), var(--gold), transparent);
+        }
+        
+        .text-old {
+            text-align: justify;
+            hyphens: auto;
+            font-size: 21px;
+            line-height: 1.82;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 20px;
+            border: 3px solid var(--beige);
+        }
+    </style>
+</head>
+<body>
+    <div class="parchment">
+        <!-- Cabeçalho ornamental -->
+        <div class="flex justify-center mb-12">
+            <div class="flex items-center gap-8">
+                <div class="w-20 h-px bg-gradient-to-r from-transparent to-amber-400"></div>
+                <i class="fa-solid fa-crown text-6xl text-amber-400 sparkle"></i>
+                <div class="w-20 h-px bg-gradient-to-l from-transparent to-amber-400"></div>
+            </div>
+        </div>
+
+        <!-- Título -->
+        <div class="text-center mb-16">
+            <h1 class="title-font text-[58px] leading-none text-amber-900 tracking-widest">MINHA PRINCESA</h1>
+            <h2 class="text-[42px] text-amber-800 mt-2">ALEH</h2>
+            <div class="ornate mx-auto w-64 my-10"></div>
+            <p class="text-[26px] italic text-amber-700">"A luz que chega até mim só por mensagens"</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-14 text-old text-amber-900">
+            
+            <p class="first-letter:text-7xl first-letter:font-bold first-letter:text-amber-700 first-letter:float-left first-letter:mr-5 first-letter:-mt-3">
+                Minha princesa Aleh,
+            </p>
+            
+            <p>
+                Eu poderia passar horas só olhando para as tuas mensagens, imaginando aqueles olhos brilhantes que eu tanto adoro.   
+                Eles são a coisa mais linda que existe. Mesmo sem nunca ter te visto pessoalmente, eu sei que eles brilham de um jeito que ilumina tudo ao meu redor.   
+                São olhos que eu vejo em cada notificação que chega, em cada palavra que tu digita, em cada momento que eu paro para pensar em ti.
+            </p>
+            
+            <p>
+                E eu amo te irritar. Amo de verdade. Amo quando tu me responde com aquela carinha de brava, amo quando tu diz “Erick para”, amo saber que sou eu quem consegue te tirar do sério de um jeito tão fofo.   
+                Te irritar é uma das minhas formas preferidas de dizer que te amo. Porque quando tu fica brava comigo, eu sinto que sou importante o suficiente para mexer com o teu coração.   
+                É como se cada “para de ser chato” fosse um beijo disfarçado.
+            </p>
+            
+            <div class="ornate my-12"></div>
+            
+            <p>
+                Desde o primeiro dia que começamos a conversar por mensagem, eu soube que tu eras diferente. Tu não és só alguém que eu converso, Tu és a pessoa que me faz esperar o celular vibrar como se fosse o melhor presente do mundo.   
+                Eu acordo pensando no que tu vai me mandar hoje, e durmo relendo as nossas conversas antigas só para sentir de novo aquele friozinho na barriga.
+            </p>
+            
+            <p>
+                Tu tens um jeito único de escrever. Cada palavra tua tem sabor. Quando tu conta sobre o teu dia, eu sinto que estou vivendo ele contigo. Quando tu me manda uma foto aleatória, eu guardo como se fosse um tesouro.   
+                E quando tu me responde rápido, eu sorrio sozinho. Quando tu demora, eu fico ansioso, mas é uma ansiedade boa, porque eu sei que tu vai voltar e vai me fazer rir de novo.
+            </p>
+            
+            <p>
+                Eu adoro quando tu me conta as coisas bobas do teu dia. Adoro quando tu reclama de algo e eu posso te consolar com uma piada ruim só para te ver responder “você é impossível”.   
+                Adoro quando tu me manda áudio de voz e eu escuto mil vezes só para ouvir o teu tom. Adoro quando tu fica em silêncio e eu mando uma mensagem boba só para te tirar do sério.
+            </p>
+            
+            <div class="ornate my-12"></div>
+            
+            <p>
+                Tu és minha princesa. A única com quem eu quero trocar mensagens o dia inteiro, a única que me faz sorrir sozinho no meio da rua só de lembrar de uma resposta tua.   
+                Mesmo sendo só texto, tu preenches tudo. Preenches os meus pensamentos, preenches os meus dias, preenches o meu coração de um jeito que ninguém nunca conseguiu.
+            </p>
+            
+            <p>
+                Eu imagino como deve ser te ver de verdade. Imagino te olhar nos olhos e dizer tudo isso pessoalmente. Imagino te abraçar forte depois de uma discussão boba por mensagem.   
+                Imagino o dia em que a gente vai poder se ver e eu vou poder te irritar ao vivo, ver esse teu olhar bravo de perto e depois te dar um beijo para pedir desculpa.   
+                Porque eu sei que esse dia vai chegar. E quando chegar, vai ser o melhor dia da minha vida.
+            </p>
+            
+            <p>
+                Enquanto esse dia não chega, eu continuo aqui, do outro lado da tela, te amando em cada mensagem. Te amando nas respostas curtas, nas longas, nas que tu manda com emoji de coração, nas que tu manda brava.   
+                Te amando em tudo. Porque tu és a minha princesa, Aleh. E eu sou o teu príncipe chato, que vive te irritando porque não sabe amar de outro jeito.
+            </p>
+            
+            <div class="ornate my-16"></div>
+            
+            <div class="text-center text-[26px] text-amber-800 leading-snug">
+                Eu te amo, minha princesa.<br>
+                Com todos os teus olhares imaginados,<br>
+                com todas as tuas respostas bravas,<br>
+                e com todo o meu coração chato e apaixonado.<br><br>
+                Tu és o melhor que já me aconteceu, mesmo que seja só por mensagem.
+            </div>
+            
+            <div class="text-right mt-20">
+                <p class="text-4xl title-font text-amber-900">Teu Erick</p>
+                <p class="text-base text-amber-600 mt-3">que vive te irritando porque te ama demais</p>
+                <p class="text-sm text-amber-500 mt-8">E que vai continuar te amando para sempre</p>
+            </div>
+        </div>
+
+        <!-- Rodapé do livro -->
+        <div class="absolute bottom-10 left-0 right-0 flex justify-center">
+            <div class="text-amber-400/50 text-xs tracking-widest flex items-center gap-10">
+                <span>FEITO SÓ PARA ELA</span>
+                <span class="text-2xl">♡</span>
+                <span>2026</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
